@@ -1,0 +1,8 @@
+{
+  "filename": "TxDb.Rnorvegicus.UCSC.rn7.refGene_3.15.0.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "TxDb.Rnorvegicus.UCSC.rn7.refGene",
+  "source_ver": "src/contrib/TxDb.Rnorvegicus.UCSC.rn7.refGene_3.15.0.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/TxDb.Rnorvegicus.UCSC.rn7.refGene_3.15.0.tar.gz",
+  "version": "3.15.0"
+}
